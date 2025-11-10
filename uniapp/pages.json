@@ -1,0 +1,198 @@
+{
+	"pages": [
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "%index.title%",
+				"app-plus": {"titleNView": false}
+			}
+		}, {
+			"path": "pages/index/history",
+			"style": {
+				"navigationBarTitleText": "%index.history%",
+				"enablePullDownRefresh": false,
+				"app-plus": {"titleNView": false}
+			}
+		}, {
+			"path": "pages/component/component",
+			"style": {
+				"navigationBarTitleText": "%index.component%",
+				"enablePullDownRefresh": false,
+				"app-plus": {"titleNView": false}
+			}
+		}, {
+			"path": "pages/api/api",
+			"style": {
+				"navigationBarTitleText": "%index.api%",
+				"enablePullDownRefresh": false,
+				"app-plus": {"titleNView": false}
+			}
+		}, {
+			"path": "pages/schema/schema",
+			"style": {
+				"navigationBarTitleText": "%index.schema%",
+				"enablePullDownRefresh": false,
+				"app-plus": {"titleNView": false}
+			}
+		}, /* {
+			"path": "pages/demo/api",
+			"style": {
+				"navigationBarTitleText": "demo",
+				"enablePullDownRefresh": false
+			}
+		}, */ {
+			"path": "pages/login/login",
+			"style": {
+				"navigationBarTitleText": "login",
+				"enablePullDownRefresh": false,
+				"app-plus": {"titleNView": false}
+			}
+		}, {
+			"path": "pages/reg/reg",
+			"style": {
+				"navigationBarTitleText": "reg",
+				"enablePullDownRefresh": false,
+				"app-plus": {"titleNView": false}
+			}
+		}, {
+			"path": "pages/vip/vip",
+			"style": {
+				"navigationBarTitleText": "vip",
+				"enablePullDownRefresh": false,
+				"app-plus": {"titleNView": false}
+			}
+		}, {
+			"path": "pages/chong/chong",
+			"style": {
+				"navigationBarTitleText": "chong",
+				"enablePullDownRefresh": false,
+				"app-plus": {"titleNView": false}
+			}
+		}, {
+			"path": "pages/ti/ti",
+			"style": {
+				"navigationBarTitleText": "ti",
+				"enablePullDownRefresh": false,
+				"app-plus": {"titleNView": false}
+			}
+		}, {
+			"path": "pages/ti2/ti2",
+			"style": {
+				"navigationBarTitleText": "ti2",
+				"enablePullDownRefresh": false,
+				"app-plus": {"titleNView": false}
+			}
+		}, {
+			"path": "pages/tis/tis",
+			"style": {
+				"navigationBarTitleText": "tis",
+				"enablePullDownRefresh": false,
+				"app-plus": {"titleNView": false}
+			}
+		}, {
+			"path": "pages/e_pwd/e_pwd",
+			"style": {
+				"navigationBarTitleText": "e_pwd",
+				"enablePullDownRefresh": false,
+				"app-plus": {"titleNView": false}
+			}
+		}, /* {
+			"path": "pages/e_ti/e_ti",
+			"style": {
+				"navigationBarTitleText": "e_ti",
+				"enablePullDownRefresh": false,
+				"app-plus": {"titleNView": false}
+			}
+		}, */ {
+			"path": "pages/api_k/api_k",
+			"style": {
+				"navigationBarTitleText": "api_k",
+				"enablePullDownRefresh": false,
+				"app-plus": {"titleNView": false}
+			}
+		}, {
+			"path": "pages/jiaoyi/jiaoyi",
+			"style": {
+				"navigationBarTitleText": "jiaoyi",
+				"enablePullDownRefresh": false,
+				"app-plus": {"titleNView": false}
+			}
+		}, {
+			"path": "pages/women/women",
+			"style": {
+				"navigationBarTitleText": "women",
+				"enablePullDownRefresh": false,
+				"app-plus": {"titleNView": false}
+			}
+		}, {
+			"path": "pages/liushui/liushui",
+			"style": {
+				"navigationBarTitleText": "liushui",
+				"enablePullDownRefresh": false,
+				"app-plus": {"titleNView": false}
+			}
+		}, /* {
+			"path": "pages/e_yin/e_yin",
+			"style": {
+				"navigationBarTitleText": "e_yin",
+				"enablePullDownRefresh": false,
+				"app-plus": {"titleNView": false}
+			}
+		}, */ {
+		"path": "pages/renz/renz",
+		"style": {
+			"navigationBarTitleText": "e_yin",
+			"enablePullDownRefresh": false,
+			"app-plus": {"titleNView": false}
+		}
+	}, {
+		"path": "pages/invite/invite",
+		"style": {
+			"navigationBarTitleText": "invite",
+			"enablePullDownRefresh": false,
+			"app-plus": {"titleNView": false}
+		}
+	}
+],
+	"tabBar": {
+		"color": "rgba(255, 255, 255, 0.6)",
+		"selectedColor": "#ffffff",
+		"borderStyle": "white",
+		"backgroundColor": "#2c3e50",
+		"height": "50px",
+		"list": [{
+				"pagePath": "pages/index/index",
+				"text": "%index.home%",
+				"iconPath": "static/ico_g.png",
+				"selectedIconPath": "static/sy1.png"
+			},
+			{
+				"pagePath": "pages/index/history",
+				"text": "%index.history%",
+				"iconPath": "static/quotes-unselect.png",
+				"selectedIconPath": "static/quotes-select.png"
+			},{
+				"pagePath": "pages/jiaoyi/jiaoyi",
+				"text": "%index.jiaoyi%",
+				"iconPath": "static/history-unselect.png",
+				"selectedIconPath": "static/history-select.png"
+			}, {
+				"pagePath": "pages/api/api",
+				"text": "%index.api%",
+				"iconPath": "static/position-unselect.png",
+				"selectedIconPath": "static/position-select.png"
+			}, {
+				"pagePath": "pages/schema/schema",
+				"text": "%index.schema%",
+				"iconPath": "static/mine-unselect.png",
+				"selectedIconPath": "static/mine-select.png"
+			}
+		]
+	},
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "uni-app",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	}
+}
